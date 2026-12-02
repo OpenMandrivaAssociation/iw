@@ -4,10 +4,10 @@
 Summary:	Configuration utility for wireless devices
 Name:		iw
 Version:	6.17
-Release:	1
+Release:	2
 License:	BSD
 Group:		System/Base
-Url:		https://linuxwireless.org/en/users/Documentation/iw/
+Url:		https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw.html
 Source0:	http://kernel.org/pub/software/network/iw/%{name}-%{version}.tar.xz
 BuildRequires:	make
 BuildRequires:	pkgconfig(libnl-3.0)
